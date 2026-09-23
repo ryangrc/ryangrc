@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, eu sou Ryan Guilherme 👋
 
-<!--
-**ryangrc/ryangrc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas** e **Administração**. Gosto de transformar problemas do dia a dia em aplicações úteis, especialmente para pequenos negócios.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🍔 [BurgerStock — P’jotabuguer](https://github.com/ryangrc/p-jotabuguer)
+Sistema para acompanhar ingredientes, compras, pedidos, vendas e indicadores de uma hamburgueria. A versão publicada funciona no navegador e salva os dados localmente, com opção de exportar e importar backups.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+### 🌱 [Cidade Consciente](https://github.com/ryangrc/cidade_consiente_lgr)
+Projeto acadêmico inspirado no **ODS 11 — Cidades e Comunidades Sustentáveis**. Reúne guias sobre a cidade, busca por tema e um formulário de participação com dados guardados no navegador. A versão atual usa React e consulta a API de localidades do IBGE.
+
+**Tecnologias:** React, Vite, JavaScript, HTML e CSS.  
+[Veja também a primeira versão em HTML e CSS](https://github.com/ryangrc/cidade-consiente).
+
+## O que estou aprendendo
+
+- Desenvolvimento web e construção de interfaces.
+- Modelagem de sistemas e organização de dados.
+- Aplicação de tecnologia e IA a problemas reais.
+
+---
+
+💡 *Aprendo melhor construindo. Cada projeto aqui é uma oportunidade de testar uma ideia, melhorar o código e entregar algo útil.*
